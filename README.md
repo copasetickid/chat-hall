@@ -1,24 +1,12 @@
-# README
+# Chat Hall
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+* A tiny fullstack project built using Ruby on Rails. The goal is to complete this in as short a time as possible,
 
-Things you may want to cover:
 
-* Ruby version
+This app was built to the following:
 
-* System dependencies
+* The user must be able to send a text message in a web browser
 
-* Configuration
+* A server must receive the message and respond with "Acknolwedged"
 
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+* If the browser is closed completely, upon re-opening it, the messages should be displayed in the ordered they were sent/received

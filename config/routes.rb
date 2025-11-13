@@ -11,6 +11,5 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   root "pages#index"
-  resources :messages, only: [:create, :index]
-
+  resources :messages, only: [ :create, :index ]
 end
